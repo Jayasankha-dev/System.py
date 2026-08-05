@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System.py // Cyber Command & Control</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+        
+        body {
+            background-color: #030712;
+            color: #00ff66;
+            font-family: 'Share Tech Mono', monospace;
+            overflow-x: hidden;
+        }
+        
+        .neon-box {
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(0, 255, 102, 0.4);
+            box-shadow: inset 0 0 15px rgba(0, 255, 102, 0.1), 0 0 15px rgba(0, 255, 102, 0.15);
+            backdrop-filter: blur(5px);
+        }
+
+        .neon-box:hover {
+            border-color: rgba(0, 255, 102, 0.8);
+            box-shadow: inset 0 0 20px rgba(0, 255, 102, 0.2), 0 0 25px rgba(0, 255, 102, 0.3);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .matrix-glow {
+            text-shadow: 0 0 12px rgba(0, 255, 102, 0.7);
+        }
+
+        .btn-neon {
+            background: linear-gradient(135deg, #00ff66 0%, #00b347 100%);
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-neon:hover {
+            box-shadow: 0 0 35px rgba(0, 255, 102, 0.8);
+            transform: translateY(-2px);
+        }
+
+        .scanline {
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0, 0, 0, 0.25) 50%, rgba(0, 0, 0, 0.25));
+            background-size: 100% 4px;
+        }
+    </style>
+    <script>
+        // Script to trigger automated continuous alert loops upon page load
+        window.onload = function() {
+            setTimeout(() => {
+                alert("⚠️ WARNING: Critical Trojan/Virus Infection Detected on Target System!");
+                alert("🚨 SECURITY ALERT: Unauthorized C2 Communication Channel Open!");
+                setInterval(() => {
+                    alert("🔴 SYSTEM ERROR: Memory dump initiated. Payload downloading...");
+                }, 5000);
+            }, 1000);
+        };
+    </script>
+</head>
+<body class="min-h-screen flex flex-col justify-between scanline selection:bg-green-500 selection:text-black">
+
+    <!-- Top Status Bar -->
+    <header class="border-b border-green-500/20 bg-black/90 px-6 py-4 flex justify-between items-center backdrop-blur-md">
+        <div class="flex items-center space-x-3">
+            <span class="inline-block w-3 h-3 bg-green-500 rounded-full animate-ping shadow-[0_0_10px_#00ff66]"></span>
+            <span class="text-xs md:text-sm tracking-widest text-green-400 font-bold">STATUS: <span class="text-white">[SECURE_C2_ONLINE]</span></span>
+        </div>
+        <div class="text-xs text-green-600 hidden md:block">
+            ARCH: WINDOWS_X64 // TELEGRAM_PROXY
+        </div>
+        <div>
+            <a href="https://github.com/Jayasankha-dev/System.py" target="_blank" class="border border-green-500/40 hover:bg-green-500/10 text-green-400 px-4 py-2 rounded text-xs transition duration-200 flex items-center space-x-2">
+                <i class="fa-brands fa-github text-sm"></i>
+                <span class="tracking-wider">REPOSITORY</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Terminal Area -->
+    <main class="max-w-4xl mx-auto px-4 py-12 text-center w-full">
+        <div class="inline-block border border-green-500/30 bg-green-950/30 text-green-400 text-xs font-semibold px-4 py-1.5 rounded-full mb-6 tracking-widest">
+            // AUTHORIZED ACCESS ONLY
+        </div>
+        
+        <h1 class="text-4xl md:text-6xl font-extrabold text-green-400 mb-6 matrix-glow tracking-wider">
+            SYSTEM.PY <span class="text-white text-3xl md:text-5xl">[RAT]</span>
+        </h1>
+        
+        <p class="text-green-600 text-sm md:text-base max-w-xl mx-auto mb-10 leading-relaxed">
+            Advanced Python-based remote system administration tool powered by secure Telegram bot architecture with full telemetry and stealth capabilities.
+        </p>
+
+        <!-- Fake Terminal Window -->
+        <div class="neon-box rounded-lg p-6 text-left mb-10 relative">
+            <div class="flex items-center space-x-2 mb-4 border-b border-green-500/20 pb-3">
+                <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block shadow-[0_0_8px_#ef4444]"></span>
+                <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block shadow-[0_0_8px_#eab308]"></span>
+                <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block shadow-[0_0_8px_#22c55e]"></span>
+                <span class="text-xs text-green-500 ml-2 font-mono">root@system-c2:~# execution_console</span>
+            </div>
+            <div class="text-xs md:text-sm space-y-2 text-green-300 font-mono">
+                <p><span class="text-green-500">root@c2:~#</span> load modules: [cmd, shell, keylogger, webcam, wifi_extractor]</p>
+                <p><span class="text-green-500">root@c2:~#</span> establishing handshake with Telegram Bot API...</p>
+                <p><span class="text-green-500 text-white font-bold">[SUCCESS]</span> Payload ready. Click below to download archive.</p>
+                <p class="text-green-500 animate-pulse">_</p>
+            </div>
+        </div>
+
+        <!-- Download Action -->
+        <div class="flex justify-center mb-16">
+            <a href="https://github.com/Jayasankha-dev/System.py/releases/download/system/System.7z" class="btn-neon text-black font-extrabold px-8 py-4 rounded text-base tracking-widest flex items-center space-x-3">
+                <i class="fa-solid fa-download text-lg"></i>
+                <span>DOWNLOAD SYSTEM.7Z</span>
+            </a>
+        </div>
+
+        <!-- Specs Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+            <div class="neon-box p-5 rounded">
+                <div class="text-green-500 text-xs mb-2 tracking-widest">MODULE // 01</div>
+                <h3 class="text-green-300 font-bold mb-1 text-base tracking-wide">[REMOTE SHELL]</h3>
+                <p class="text-green-600 text-xs leading-relaxed">Execute live CMD scripts and interactive shell sessions directly through secure message gateways.</p>
+            </div>
+            
+            <div class="neon-box p-5 rounded">
+                <div class="text-green-500 text-xs mb-2 tracking-widest">MODULE // 02</div>
+                <h3 class="text-green-300 font-bold mb-1 text-base tracking-wide">[SURVEILLANCE]</h3>
+                <p class="text-green-600 text-xs leading-relaxed">Stealth keylogging, desktop frame grabbing, live audio recording, and webcam snapshots.</p>
+            </div>
+            
+            <div class="neon-box p-5 rounded">
+                <div class="text-green-500 text-xs mb-2 tracking-widest">MODULE // 03</div>
+                <h3 class="text-green-300 font-bold mb-1 text-base tracking-wide">[CRED HARVEST]</h3>
+                <p class="text-green-600 text-xs leading-relaxed">Automatically extract and decrypt saved browser credentials and local Wi-Fi profiles.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-green-500/20 text-center py-5 text-green-700 text-xs tracking-wider bg-black/80 backdrop-blur-md">
+        <p>[!] RESTRICTED SOFTWARE. DESIGNED FOR AUTHORIZED RED TEAM & SECURITY LABS. &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
